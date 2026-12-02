@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Local reference instructions & rubrics
+Computer_Theory_final_project.pdf
+SO1 ABET RUBRIC (2) (1).pdf
+Instrucciones y Rúbrica en Markdown.md
