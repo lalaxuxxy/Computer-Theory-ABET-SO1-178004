@@ -1,0 +1,25 @@
+/* Integration test 14: Fibonacci (7th number) and Euclidean GCD(48, 18) */
+int count = 7;
+int a = 0;
+int b = 1;
+int k = 1;
+
+while (k < count) {
+    int next = a + b;
+    a = b;
+    b = next;
+    k = k + 1;
+}
+print(b);
+
+// Euclidean GCD using subtraction
+int x = 48;
+int y = 18;
+while (x != y) {
+    if (x > y) {
+        x = x - y;
+    } else {
+        y = y - x;
+    }
+}
+print(x);

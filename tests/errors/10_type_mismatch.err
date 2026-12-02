@@ -1,0 +1,2 @@
+SemanticError
+Arithmetic operator '+' requires ('int', 'int')

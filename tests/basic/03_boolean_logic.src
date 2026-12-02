@@ -1,0 +1,9 @@
+// Basic test 03: Boolean logic (!, &&, ||)
+bool t = true;
+bool f = false;
+bool r1 = t && !f;
+bool r2 = f || (t && false);
+bool r3 = !f || f;
+print(r1);
+print(r2);
+print(r3);

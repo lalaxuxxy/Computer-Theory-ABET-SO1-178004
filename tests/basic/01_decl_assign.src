@@ -1,0 +1,10 @@
+// Basic test 01: Variable declarations and assignments
+int x;
+int a;
+bool ok;
+x = 13;
+a = x + 7;
+ok = true;
+print(x);
+print(a);
+print(ok);

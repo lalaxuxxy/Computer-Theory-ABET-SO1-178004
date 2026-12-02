@@ -1,0 +1,4 @@
+// Semantic Error test 12: Duplicate declaration in the same scope
+int a = 1;
+int a = 2;
+print(a);

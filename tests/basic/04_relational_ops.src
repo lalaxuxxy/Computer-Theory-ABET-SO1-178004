@@ -1,0 +1,10 @@
+// Basic test 04: Relational and equality operators
+int x = 10;
+int y = 20;
+print(x < y);
+print(x <= 10);
+print(x > y);
+print(y >= 20);
+print(x == 10);
+print(x != y);
+print(true == !false);

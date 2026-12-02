@@ -1,0 +1,9 @@
+/* Basic test 02: Arithmetic operators, precedence, and unary minus */
+int a = 2 + 3 * 4;
+int b = (2 + 3) * 4;
+int c = 20 / 3 - 2;
+int d = -a + b;
+print(a);
+print(b);
+print(c);
+print(d);

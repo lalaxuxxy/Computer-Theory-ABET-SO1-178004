@@ -1,0 +1,5 @@
+// Semantic Error test 11: Non-boolean condition in if statement
+int count = 5;
+if (count) {
+    print(count);
+}

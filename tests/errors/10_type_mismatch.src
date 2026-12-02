@@ -1,0 +1,4 @@
+// Semantic Error test 10: Type mismatch (int + bool)
+int x = 10;
+bool flag = true;
+int z = x + flag;
